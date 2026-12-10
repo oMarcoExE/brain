@@ -1,10 +1,12 @@
-# Gera uma versão nova do Brain para Mac sempre que uma tag vX.Y.Z é enviada.
+# Gera uma versão nova do Brain para Mac sempre que o número da versão muda
+# em src-tauri/tauri.conf.json na branch main. A tag vX.Y.Z é criada aqui mesmo.
 # O app instalado encontra essa versão sozinho (latest.json) e se atualiza.
 name: Publicar versão
 
 on:
   push:
-    tags: ["v*"]
+    branches: [main]
+    paths: ["src-tauri/tauri.conf.json"]
   workflow_dispatch:
 
 permissions:
@@ -37,8 +39,8 @@ jobs:
           TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
           TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ""
         with:
-          tagName: ${{ github.ref_name }}
-          releaseName: "Brain ${{ github.ref_name }}"
+          tagName: v__VERSION__
+          releaseName: "Brain v__VERSION__"
           releaseBody: "Versão nova do Brain. O app instalado se atualiza sozinho."
           releaseDraft: false
           prerelease: false
