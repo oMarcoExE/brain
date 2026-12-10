@@ -44,7 +44,7 @@
   },
   "plugins": {
     "updater": {
-      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDk2NjdDMjAxRTAwRjVGOEQKUldTTlh3L2dBY0pubGpHMkM5ODM1SGlmbWt0akJxdTY4TFRjK3VnNTlWRVdpb3hjeUYweTZOcjgK",
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEVERUExRUFFQjJDM0M2NkIKUldScnhzT3lyaDdxN2FEd1ZRQnovRGdXUEEzeElLaS8xNlJZeVVPZXlVWEtRRllNeUFoVlpmdW4K",
       "endpoints": [
         "https://github.com/oMarcoExE/brain/releases/latest/download/latest.json"
       ]
